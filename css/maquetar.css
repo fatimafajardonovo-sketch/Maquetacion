@@ -1,0 +1,267 @@
+/* Reset CSS */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+/* / Reset CSS */
+
+/* Styles */
+h2 {
+    font-weight: 500;
+    font-size: 32px;
+}
+
+h3 {
+    font-weight: 500;
+    font-size: 25px;
+}
+
+h4 {
+    font-weight: 500;
+    font-size: 19px;
+}
+
+p {
+    font-weight: 400;
+    font-size: 15px;
+}
+
+section {
+    padding: 48px 0;
+    background-color: #FBFBFB;
+}
+
+.block {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.btn {
+    padding: 16px 32px;
+    background-color: black;
+    color: white;
+    border-radius: 100px;
+    text-align: center;
+}
+/* / Styles */
+
+.text__block {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+}
+
+.text__image {
+    flex: 1 1 250px;
+}
+
+.text__content {
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: center;
+
+    padding: 16px;
+}
+
+/* Cards */
+
+.cards__block {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.cards__card {
+    flex: 1 1 250px;
+    padding: 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Services */
+
+.services__block {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 32px;
+}
+
+.services__cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 0;
+}
+
+.services__card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    flex: 1 1 250px;
+}
+
+/* My Services */
+
+.my-services__block {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.my-services__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.my-services__cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 0;
+}
+
+.my-services__card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1 1 250px;
+}
+
+.my-services__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & p, a {
+        font-size: 19px;
+    }
+
+    & a {
+        font-weight: 500;
+    }
+}
+
+/* Bob Esponja */
+
+.bob__block {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.bob__content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+}
+
+.bob__text {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    & p {
+        flex: 1 1 250px;
+    }
+}
+
+/* About */
+
+.about__block {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.about__images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    & div {
+        flex: 1 1 250px;
+        width: 100%;
+    }
+}
+
+.about__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+}
+
+.about__column {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 16px;
+    padding: 16px 0;
+    align-items: center;
+
+    & * {
+        flex: 1 1 250px;
+    }
+}
+.corasson {
+    font-size: 32px;
+    color: red;
+
+    
+}
+
+
+
+/* Icon */
+
+.icon__block {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.icon__items{
+    display: flex;
+    flex-wrap: row;
+    gap: 16px;
+}
+.icon__item {
+    display: flex;
+    flex: 1 1 250px;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    background-color: #F0f0f0;
+
+}
+.icon__text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.icon__column {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
